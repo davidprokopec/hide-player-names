@@ -1,0 +1,4 @@
+name: hide-player-names
+version: '1.0'
+main: org.davidp.hidePlayerNames.HidePlayerNames
+api-version: '1.21'
